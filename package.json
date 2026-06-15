@@ -1,0 +1,14 @@
+{
+  "name": "poc-cicd",
+  "version": "1.0.0",
+  "description": "A tiny project to learn CI/CD",
+  "type": "module",
+  "main": "src/calculator.js",
+  "scripts": {
+    "lint": "node --check src/calculator.js",
+    "test": "node --test",
+    "build": "echo \"No build step needed for this POC\" && exit 0",
+    "start": "node src/index.js"
+  },
+  "license": "MIT"
+}
